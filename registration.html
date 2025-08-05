@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration Form</title>
+    <style>
+        body {
+            font-family:arial,sans-serif;
+            background-color:#f4f4f3;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            margin:0;
+        }
+        .registration-form {
+            background-color: #fff;
+            padding: 20px;
+        border: radius 8px;
+            }
+            .registration-form h2 {
+                margin-bottom: 20px;
+                font-size: 20px;
+                color: #333;
+            }
+            .form-group {
+                margin-bottom: 15px
+            }
+            
+    </style>
+    </head>
+    <body>
+        <div class=""registration-form">
+        <h2>Event Registration</h2>
+    <form action="/submit"method="post">
+        <div class="form action">
+            <label input="name">Full Name</label>
+            <input type="text"id="name" name="name" required>
+
+        </div>
+        <div class="form group">
+            <label input="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        </div>
+         <div class="form group">
+            <label input="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required>
+        </div>
+         <div class="form group">
+            <label input="event">Event</label>
+        <select id="event" name="event" required>
+            <option value="">select Event </option>
+            <option value="event1">Paper presentation</option>
+            <option value="event2">Poster presentation</option>
+             <option value="event3">Project Expo</option>
+             </select>
+            </div>
+            <div class="form-group">
+                <button type="submit">Registration</button>
+
+            </div>
+    </form>
+</div>
+    </body>
+</html>
